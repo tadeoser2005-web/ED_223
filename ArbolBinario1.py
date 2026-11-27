@@ -29,3 +29,4 @@ def imprimirArbol(nodo,nivel=0,prefijo="Raiz"):
         imprimirArbol(nodo.derecha,nivel + 1, "derecha: ")
 
 imprimirArbol(raiz)
+#hoa
